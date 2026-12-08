@@ -1,0 +1,23 @@
+# Binaries
+/bin/
+/paymos-exporter
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test & coverage output
+*.test
+*.out
+coverage.*
+
+# Local env files
+.env
+.env.*
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
